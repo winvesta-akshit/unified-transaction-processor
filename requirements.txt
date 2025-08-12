@@ -1,0 +1,10 @@
+# No external dependencies required
+# This project uses Python standard library only
+
+# Python version compatibility
+# Python >= 3.7
+
+# For development (optional):
+# pytest>=6.0.0
+# black>=21.0.0
+# flake8>=3.8.0
